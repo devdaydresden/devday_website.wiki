@@ -112,6 +112,12 @@ I want to register as an attendee in a quick and easy way. (Including registerin
 * Automatically process registration within the website
 * Automatically print the badge after checkin process was successful
 
+### Check speakers in to the event
+
+* Identification of speakers on checkin
+* Separate counter for speakers
+* Notify helper on checkin of a speaker
+
 ### Know how many attendees have registered, and how many have checked in
 
 * Get a summary report over all users and their status for the whole event
