@@ -109,11 +109,13 @@ I want to register as an attendee in a quick and easy way. (Including registerin
 ### Check attendees in to the event (QR code)
 
 * Scan a code on a mobile device
-* Automatically process registration within the Website
+* Automatically process registration within the website
+* Automatically print the badge after checkin process was successful
 
 ### Know how many attendees have registered, and how many have checked in
 
-* Get a summary report over all users and their status
+* Get a summary report over all users and their status for the whole event
+* Get a summary report over all attendees and their status for the certain talks/workshops
 
 ### Verify registration and check-in status for a user
 
@@ -126,6 +128,8 @@ I want to register as an attendee in a quick and easy way. (Including registerin
 
 ### Invite speakers to submit proposals
 
+* Page(s) for promoting the event to speakers (devday.de/become-a-speaker)
+
 ### Organize the program committee work, plan the session grid
 
 * Have a list of all submitted proposals
@@ -135,7 +139,13 @@ I want to register as an attendee in a quick and easy way. (Including registerin
 
 ### Enter Lightning talk info quickly and easily
 
+* Edit the session grid on event day
+* Easy address (potential) speakers
+
 ### Get feedback from registered attendees about which sessions are most popular (for planning purposes)
+
+* Overview page with voting for popular sessions
+* Report results of voting
 
 ### Collect feedback on the event
 
@@ -146,6 +156,7 @@ I want to register as an attendee in a quick and easy way. (Including registerin
 
 * Ask attendees for feedback on talks or the whole event
 * Easy way to give feedback (clear form, meaningful presets)
+* Integration into session page
 
 ### Help with creating social media posts for the event, sponsors and talks/speakers
 
