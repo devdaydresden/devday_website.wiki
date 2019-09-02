@@ -93,9 +93,16 @@ I want to register as an attendee in a quick and easy way. (Including registerin
 
 ### Learn about sponsoring opportunities and packages
 
+* "landing page" for sponsors
+
 ### Upload my logo
 
+* Login with my account
+* Have a clear page to edit my data
+
 ### See that I am well represented as a sponsor
+
+* Know who to contact in case of furhter questions
 
 ## Organizers
 
