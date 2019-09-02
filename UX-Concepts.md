@@ -26,15 +26,40 @@ Organizers use the web site to manage the event.
 
 ### Become a registered attendee
 
+I want to register as an attendee in a quick and easy way. (Including registering as a user on the website.) Also, I want to verify my status (that I have successfully registered.)
+
 ### Plan my day as an attendee
+
+* Review session grid
+* Mark sessions as favorites
+* View all sessions in a compact format
+* View my favorites
+* Prepare my badge: enter name, select topics/icons
 
 ### Arrive at the venue
 
+* How to get to the venue (links to transport options)
+* Quick and easy check in process
+* Have my badge ready for me
+
 ### Stay informed throughout the day
+
+* Map of rooms and facilities
+* Easily see/access social media
+* Get updates on changes to the session grid
+* Get updates on important event info
+* Notification about upcoming talk (that I have favored)
+* Activities in addition to the session grid (foosbal table, sponsor's exhibition, etc.)
 
 ### Watch video/look at slides of a talk after the event
 
+* Easily locate detail page for a talk
+* Page contains all info on speaker, video, slides, etc.
+* Notifications about uploaded video, slides, etc.
+
 ### Share info about a talk with friends
+
+* Shariff buttons
 
 ## Speakers
 
@@ -72,6 +97,8 @@ Learn about the state of my proposal, including potential discussions with the p
 
 ### Organize the program committee work, plan the session grid
 
+### Enter Lightning talk info quickly and easily
+
 ### Get feedback from registered attendees about which sessions are most popular (for planning purposes)
 
 ### Collect feedback on the event
@@ -79,5 +106,7 @@ Learn about the state of my proposal, including potential discussions with the p
 ### Collect feedback on talks for speakers
 
 ### Help with creating social media posts for the event, sponsors and talks/speakers
+
+* Create tweet when uploading slides/videos for a talk
 
 ### Create badges for attendees on checkin
