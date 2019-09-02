@@ -65,15 +65,29 @@ I want to register as an attendee in a quick and easy way. (Including registerin
 
 ### Submit a talk proposal
 
-Learn about the state of my proposal, including potential discussions with the program committee.
+* Learn about the state of my proposal
+* See comments and answer for my proposals
+* Edit my proposals
+* Beeing guided through the processess (summary, prerequisits, how data will be used)
+* Additional fields for certain info (links to other talks, related links)
+* Edit the proposals using a rich text editor (markdown)
 
 ### Communicate with the organizers
 
+* Easily have access to necessary contact information
+* See important information (schedule, food & drink,...)
+
 ### Update personal information for publication
+
+* Beeing guided how to update information
 
 ### View feedback on talk after the event
 
+* Have a easy to find list of feedback information
+
 ### Share talk info with friends
+
+* Shariff buttons
 
 ## Sponsors
 
