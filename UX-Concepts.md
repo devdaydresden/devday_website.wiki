@@ -108,15 +108,30 @@ I want to register as an attendee in a quick and easy way. (Including registerin
 
 ### Check attendees in to the event (QR code)
 
+* Scan a code on a mobile device
+* Automatically process registration within the Website
+
 ### Know how many attendees have registered, and how many have checked in
 
-### Verify registration and check in status for a user
+* Get a summary report over all users and their status
+
+### Verify registration and check-in status for a user
+
+* See detail information on a user/attendee and see the history (registered, verified,...)
 
 ### Provide information about the event in general, preparations, how the event will be organized, etc.
+
+* "Landing pages" for different purposes (for speaker, sponsors, attendees,...)
+* FAQs
 
 ### Invite speakers to submit proposals
 
 ### Organize the program committee work, plan the session grid
+
+* Have a list of all submitted proposals
+* Store relevant information (review results, reviewer, annoations, selection status, category)
+* Define a grid format
+* Map talks to a slot within the grid
 
 ### Enter Lightning talk info quickly and easily
 
@@ -124,10 +139,20 @@ I want to register as an attendee in a quick and easy way. (Including registerin
 
 ### Collect feedback on the event
 
+* Ask attendees for feedback on talks or the whole event
+* Easy way to give feedback (clear form, meaningful presets)
+
 ### Collect feedback on talks for speakers
+
+* Ask attendees for feedback on talks or the whole event
+* Easy way to give feedback (clear form, meaningful presets)
 
 ### Help with creating social media posts for the event, sponsors and talks/speakers
 
 * Create tweet when uploading slides/videos for a talk
 
 ### Create badges for attendees on checkin
+
+* Print badges immediately and automatically after check in
+* Let the attendees edit badge info (displayed name, company, hashtags) online
+* Let the attendees edit badge info offline
