@@ -111,6 +111,7 @@ I want to register as an attendee in a quick and easy way. (Including registerin
 * Scan a code on a mobile device
 * Automatically process registration within the website
 * Automatically print the badge after checkin process was successful
+* Easily distinguish different attendees (ordinary attendee, workshop,...)
 
 ### Check speakers in to the event
 
